@@ -21,11 +21,11 @@
     "CategoryTags": [
       "utility"
     ],
-    "IconUrl": "https://cdn.jsdelivr.net/gh/lkbby/cy-plugins@main/icon.png",
+    "IconUrl": "https://cdn.jsdelivr.net/gh/lkbby/cy-plugins@v0.2.39/icon.png",
     "ImageUrls": [],
     "RepoUrl": "https://github.com/lkbby/cy-plugins",
-    "DownloadLinkInstall": "https://cdn.jsdelivr.net/gh/lkbby/cy-plugins@main/cy.zip",
-    "DownloadLinkUpdate": "https://cdn.jsdelivr.net/gh/lkbby/cy-plugins@main/cy.zip",
-    "DownloadLinkTesting": "https://cdn.jsdelivr.net/gh/lkbby/cy-plugins@main/cy.zip"
+    "DownloadLinkInstall": "https://cdn.jsdelivr.net/gh/lkbby/cy-plugins@v0.2.39/cy.zip",
+    "DownloadLinkUpdate": "https://cdn.jsdelivr.net/gh/lkbby/cy-plugins@v0.2.39/cy.zip",
+    "DownloadLinkTesting": "https://cdn.jsdelivr.net/gh/lkbby/cy-plugins@v0.2.39/cy.zip"
   }
 ]
