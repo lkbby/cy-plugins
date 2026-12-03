@@ -1,0 +1,31 @@
+[
+  {
+    "Author": "cy",
+    "Name": "cy",
+    "InternalName": "cy",
+    "Punchline": "cy自用ff14小工具",
+    "Description": "日常游玩的小功能",
+    "AssemblyVersion": "0.2.38",
+    "TestingAssemblyVersion": "0.2.38",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": true,
+    "Tags": [
+      "utility",
+      "movement"
+    ],
+    "CategoryTags": [
+      "utility"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/lkbby/cy-plugins/main/icon.png",
+    "ImageUrls": [],
+    "RepoUrl": "https://github.com/lkbby/cy-plugins",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/lkbby/cy-plugins/main/cy.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/lkbby/cy-plugins/main/cy.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/lkbby/cy-plugins/main/cy.zip"
+  }
+]
