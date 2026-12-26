@@ -24,8 +24,8 @@
     "IconUrl": "https://cdn.jsdelivr.net/gh/lkbby/cy-plugins@v0.2.89/icon.png",
     "ImageUrls": [],
     "RepoUrl": "https://github.com/lkbby/cy-plugins",
-    "DownloadLinkInstall": "https://cdn.jsdelivr.net/gh/lkbby/cy-plugins@v0.2.89/cy.zip",
-    "DownloadLinkUpdate": "https://cdn.jsdelivr.net/gh/lkbby/cy-plugins@v0.2.89/cy.zip",
-    "DownloadLinkTesting": "https://cdn.jsdelivr.net/gh/lkbby/cy-plugins@v0.2.89/cy.zip"
+    "DownloadLinkInstall": "https://cdn.jsdelivr.net/gh/lkbby/cy-plugins@v0.2.89-r2/cy.zip",
+    "DownloadLinkUpdate": "https://cdn.jsdelivr.net/gh/lkbby/cy-plugins@v0.2.89-r2/cy.zip",
+    "DownloadLinkTesting": "https://cdn.jsdelivr.net/gh/lkbby/cy-plugins@v0.2.89-r2/cy.zip"
   }
 ]
